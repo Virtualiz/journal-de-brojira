@@ -33,5 +33,12 @@
   { "id": "moona-games", "name": "Moona Games" },
   { "id": "ludonova", "name": "Ludonova" },
   { "id": "allplay", "name": "Allplay" },
-  { "id": "usaopoly", "name": "USAopoly" }
+  { "id": "usaopoly", "name": "USAopoly" },
+  { "id": "blue-orange", "name": "Blue Orange" },
+  { "id": "tribuo", "name": "Tribuo" },
+  { "id": "goliath", "name": "Goliath" },
+  { "id": "ludonaute", "name": "Ludonaute" },
+  { "id": "konami", "name": "Konami" },
+  { "id": "uvs-games", "name": "UVS Games" },
+  { "id": "studio-deadcrows", "name": "Studio Deadcrows" }
 ]
