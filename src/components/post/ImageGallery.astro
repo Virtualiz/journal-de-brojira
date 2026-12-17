@@ -22,6 +22,16 @@ const colClass = {
   3: "grid-cols-2 md:grid-cols-3",
   4: "grid-cols-2 md:grid-cols-4",
 }[columns];
+
+// Tailles responsives : une image fait au plus 320px (max-w-xs), la moitié de l'écran sur mobile,
+// et sur ordinateur la largeur d'une colonne dans l'article (max-w-3xl, environ 736px utiles).
+// Le navigateur choisit dans `widths` la plus petite version suffisante (écrans haute densité compris).
+const widths = [200, 320, 480, 640];
+const sizes = {
+  2: "min(50vw, 320px)",
+  3: "(min-width: 768px) 230px, min(50vw, 320px)",
+  4: "(min-width: 768px) 175px, min(50vw, 320px)",
+}[columns];
 ---
 
 <ul
@@ -36,6 +46,8 @@ const colClass = {
           <Picture
             src={image.src}
             alt={image.alt}
+            widths={widths}
+            sizes={sizes}
             class="mx-auto h-auto w-full max-w-xs rounded-box shadow-md"
           />
           {image.caption && (
