@@ -40,5 +40,18 @@
   { "id": "ludonaute", "name": "Ludonaute" },
   { "id": "konami", "name": "Konami" },
   { "id": "uvs-games", "name": "UVS Games" },
-  { "id": "studio-deadcrows", "name": "Studio Deadcrows" }
+  { "id": "studio-deadcrows", "name": "Studio Deadcrows" },
+  { "id": "next-move", "name": "Next Move" },
+  { "id": "days-of-wonder", "name": "Days of Wonder" },
+  { "id": "incredible-dream-studios", "name": "Incredible Dream Studios" },
+  { "id": "tricktakers-games", "name": "Tricktakers Games" },
+  { "id": "glass-cannon-unplugged", "name": "Glass Cannon Unplugged" },
+  { "id": "synapses-games", "name": "Synapses Games" },
+  { "id": "playpunk", "name": "PlayPunk" },
+  { "id": "unexpected-games", "name": "Unexpected Games" },
+  { "id": "le-scorpion-masque", "name": "Le Scorpion Masqué" },
+  { "id": "space-cowboys", "name": "Space Cowboys" },
+  { "id": "open-sesame-games", "name": "Open Sesame Games" },
+  { "id": "bandai", "name": "Bandai" },
+  { "id": "lookout-games", "name": "Lookout Games" }
 ]

@@ -2,6 +2,8 @@
 // Image interne aux composants de billet.
 // - `src` : URL (string) ou image importée depuis src/assets (ImageMetadata, optimisée par Astro).
 // - `alt` est OBLIGATOIRE. Mettre alt="" uniquement si l'image est purement décorative.
+// - `widths` + `sizes` (facultatifs, images importées seulement) : génèrent plusieurs tailles
+//   pour que le navigateur télécharge la plus petite suffisante (voir ImageGallery).
 import { Image } from "astro:assets";
 
 interface Props {
@@ -9,15 +11,17 @@ interface Props {
   alt: string;
   class?: string;
   loading?: "lazy" | "eager";
+  widths?: number[];
+  sizes?: string;
 }
 
-const { src, alt, class: className, loading = "lazy" } = Astro.props;
+const { src, alt, class: className, loading = "lazy", widths, sizes } = Astro.props;
 ---
 
 {
   typeof src === "string" ? (
     <img src={src} alt={alt} loading={loading} decoding="async" class={className} />
   ) : (
-    <Image src={src} alt={alt} loading={loading} class={className} />
+    <Image src={src} alt={alt} loading={loading} class={className} widths={widths} sizes={sizes} />
   )
 }
